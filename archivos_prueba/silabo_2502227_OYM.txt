@@ -1,0 +1,13 @@
+SÍLABO (archivo de prueba)
+Universidad Nacional de San Agustín de Arequipa · Escuela Profesional de Ingeniería de Sistemas
+Semestre 2026-B
+
+Curso: Organización y Métodos
+Código: 2502227
+Créditos: 3
+Docente(s): William Milton Bornas Rios; Oscar Alberto Ramírez Valdez
+
+Fórmula del promedio final: (0.10*EP1+0.20*EC1)+(0.10*EP2+0.20*EC2)+(0.10*EF+0.30*EC3)
+Evaluaciones: Examen 1 (30/09), Examen 2 (11/11), Examen sustitutorio (07/12), Examen 3 (16/12)
+
+Nota: archivo de texto de prueba generado a partir de la hoja de sílabos; reemplazar por el sílabo oficial en PDF.

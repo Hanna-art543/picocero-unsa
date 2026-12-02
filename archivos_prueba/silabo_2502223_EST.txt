@@ -1,0 +1,13 @@
+SÍLABO (archivo de prueba)
+Universidad Nacional de San Agustín de Arequipa · Escuela Profesional de Ingeniería de Sistemas
+Semestre 2026-B
+
+Curso: Estadística Matemática
+Código: 2502223
+Créditos: 4
+Docente(s): Antonia Quispe Mamani
+
+Fórmula del promedio final: 0.20*EC1+0.10*Ex1+0.20*EC2+0.15*Ex2+0.20*EC3+0.15*Ex3
+Evaluaciones: Examen 1 (21/09), Examen 2 (22/10), Examen 3 (26/11)
+
+Nota: archivo de texto de prueba generado a partir de la hoja de sílabos; reemplazar por el sílabo oficial en PDF.
